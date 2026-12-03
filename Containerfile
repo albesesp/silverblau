@@ -1,4 +1,4 @@
-FROM quay.io/fedora-ostree-desktops/silverblue:45@sha256:85d60326584c1220e06dbc01619560cfc62d42bbb56ffdde30242092c04d7438
+FROM quay.io/fedora-ostree-desktops/silverblue:45@sha256:586d76be6a429e1716462c499364dc309c053a67740c6f17c84adebdc15965a6
 
 RUN --mount=type=tmpfs,target=/run \
     --mount=type=tmpfs,target=/tmp \
